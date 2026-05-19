@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 760" role="img" aria-label="Abstract map of bushfire risk assessment zones">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#f3f1ea"/>
+      <stop offset="1" stop-color="#cfc4a3"/>
+    </linearGradient>
+    <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.4" fill="#10201d" opacity=".14"/>
+    </pattern>
+    <filter id="s" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#10201d" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <rect width="980" height="760" rx="48" fill="url(#bg)"/>
+  <rect width="980" height="760" rx="48" fill="url(#dots)" opacity=".55"/>
+  <path d="M68 505 C190 410 265 420 366 322 C471 219 575 178 694 223 C790 260 849 341 920 327" fill="none" stroke="#10201d" stroke-opacity=".18" stroke-width="18" stroke-linecap="round"/>
+  <path d="M82 564 C238 500 287 520 427 414 C527 338 666 326 895 426" fill="none" stroke="#10201d" stroke-opacity=".12" stroke-width="12" stroke-linecap="round"/>
+  <path d="M113 132 L430 88 L667 178 L839 116 L908 224 L760 306 L808 536 L622 642 L392 598 L233 676 L92 542 Z" fill="#fff" opacity=".58"/>
+  <path d="M113 132 L430 88 L667 178 L839 116 L908 224 L760 306 L808 536 L622 642 L392 598 L233 676 L92 542 Z" fill="none" stroke="#10201d" stroke-opacity=".16" stroke-width="3"/>
+  <path d="M171 258 C240 187 330 172 410 226 C478 272 521 344 492 430 C462 518 377 549 285 527 C178 502 106 438 118 354 C124 316 142 288 171 258Z" fill="#1c6b5a" opacity=".72"/>
+  <path d="M532 224 C608 189 697 199 755 257 C817 319 804 407 741 456 C680 504 585 501 532 444 C482 390 467 254 532 224Z" fill="#d8c79e" opacity=".74"/>
+  <path d="M529 472 C613 437 721 470 747 557 C771 638 677 676 584 641 C500 609 449 506 529 472Z" fill="#2f9077" opacity=".62"/>
+  <g filter="url(#s)">
+    <rect x="536" y="72" width="322" height="142" rx="22" fill="#10201d"/>
+    <text x="566" y="114" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="800" fill="#79c7b3" letter-spacing="2">SITE RISK RECORD</text>
+    <rect x="566" y="138" width="238" height="12" rx="6" fill="#fff" opacity=".76"/>
+    <rect x="566" y="164" width="178" height="12" rx="6" fill="#fff" opacity=".34"/>
+  </g>
+  <g>
+    <circle cx="285" cy="360" r="18" fill="#10201d"/>
+    <circle cx="285" cy="360" r="38" fill="none" stroke="#10201d" stroke-opacity=".28" stroke-width="4"/>
+    <circle cx="666" cy="347" r="18" fill="#10201d"/>
+    <circle cx="666" cy="347" r="38" fill="none" stroke="#10201d" stroke-opacity=".28" stroke-width="4"/>
+    <circle cx="631" cy="558" r="18" fill="#10201d"/>
+    <circle cx="631" cy="558" r="38" fill="none" stroke="#10201d" stroke-opacity=".28" stroke-width="4"/>
+  </g>
+  <g fill="none" stroke="#10201d" stroke-opacity=".38" stroke-width="3" stroke-dasharray="9 11">
+    <path d="M285 360 C382 326 492 328 666 347"/>
+    <path d="M666 347 C665 420 661 485 631 558"/>
+  </g>
+</svg>
